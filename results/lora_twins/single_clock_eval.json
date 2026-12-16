@@ -1,0 +1,107 @@
+{
+  "clock_mode": "single_clock",
+  "budgets": {
+    "B1": {
+      "n": 50,
+      "seen": true,
+      "st_acc_pct": 70.0,
+      "st_ci95": [
+        56.25,
+        80.9
+      ],
+      "tt_acc_pct": 72.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 5.33,
+      "tta_p50_s": 4.96,
+      "ut_pos_delta_mean": 3.0,
+      "ut_pos_delta_max": 3,
+      "nan_count": 0,
+      "elapsed_s": 263.7
+    },
+    "B2": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 68.0,
+      "st_ci95": [
+        54.19,
+        79.24
+      ],
+      "tt_acc_pct": 70.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 2.65,
+      "tta_p50_s": 2.32,
+      "ut_pos_delta_mean": 3.15,
+      "ut_pos_delta_max": 4,
+      "nan_count": 0,
+      "elapsed_s": 273.8
+    },
+    "B4": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 74.0,
+      "st_ci95": [
+        60.45,
+        84.13
+      ],
+      "tt_acc_pct": 76.0,
+      "think_closed_pct": 92.0,
+      "tta_mean_s": 1.08,
+      "tta_p50_s": 0.88,
+      "ut_pos_delta_mean": 3.25,
+      "ut_pos_delta_max": 6,
+      "nan_count": 0,
+      "elapsed_s": 340.2
+    },
+    "B8": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 76.0,
+      "st_ci95": [
+        62.59,
+        85.7
+      ],
+      "tt_acc_pct": 78.0,
+      "think_closed_pct": 96.0,
+      "tta_mean_s": 0.5,
+      "tta_p50_s": 0.32,
+      "ut_pos_delta_mean": 3.31,
+      "ut_pos_delta_max": 10,
+      "nan_count": 0,
+      "elapsed_s": 358.7
+    },
+    "Binf": {
+      "n": 50,
+      "seen": true,
+      "st_acc_pct": 70.0,
+      "st_ci95": [
+        56.25,
+        80.9
+      ],
+      "tt_acc_pct": 78.0,
+      "think_closed_pct": 94.0,
+      "tta_mean_s": 0.0,
+      "tta_p50_s": 0.0,
+      "ut_pos_delta_mean": 3.35,
+      "ut_pos_delta_max": 450,
+      "nan_count": 0,
+      "elapsed_s": 410.7
+    },
+    "R[1,16]": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 76.0,
+      "st_ci95": [
+        62.59,
+        85.7
+      ],
+      "tt_acc_pct": 78.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 0.71,
+      "tta_p50_s": 0.24,
+      "ut_pos_delta_mean": 3.3,
+      "ut_pos_delta_max": 18,
+      "nan_count": 0,
+      "elapsed_s": 348.3
+    }
+  }
+}

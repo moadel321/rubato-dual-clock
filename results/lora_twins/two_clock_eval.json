@@ -1,0 +1,107 @@
+{
+  "clock_mode": "two_clock",
+  "budgets": {
+    "B1": {
+      "n": 50,
+      "seen": true,
+      "st_acc_pct": 60.0,
+      "st_ci95": [
+        46.18,
+        72.39
+      ],
+      "tt_acc_pct": 66.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 5.28,
+      "tta_p50_s": 5.04,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 247.8
+    },
+    "B2": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 70.0,
+      "st_ci95": [
+        56.25,
+        80.9
+      ],
+      "tt_acc_pct": 72.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 2.51,
+      "tta_p50_s": 2.16,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 260.1
+    },
+    "B4": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 64.0,
+      "st_ci95": [
+        50.14,
+        75.86
+      ],
+      "tt_acc_pct": 66.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 1.08,
+      "tta_p50_s": 0.96,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 279.7
+    },
+    "B8": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 60.0,
+      "st_ci95": [
+        46.18,
+        72.39
+      ],
+      "tt_acc_pct": 72.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 0.41,
+      "tta_p50_s": 0.4,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 301.9
+    },
+    "Binf": {
+      "n": 50,
+      "seen": true,
+      "st_acc_pct": 70.0,
+      "st_ci95": [
+        56.25,
+        80.9
+      ],
+      "tt_acc_pct": 72.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 0.0,
+      "tta_p50_s": 0.0,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 326.0
+    },
+    "R[1,16]": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 58.0,
+      "st_ci95": [
+        44.23,
+        70.62
+      ],
+      "tt_acc_pct": 70.0,
+      "think_closed_pct": 98.0,
+      "tta_mean_s": 0.52,
+      "tta_p50_s": 0.32,
+      "ut_pos_delta_mean": 2.0,
+      "ut_pos_delta_max": 2,
+      "nan_count": 0,
+      "elapsed_s": 327.6
+    }
+  }
+}

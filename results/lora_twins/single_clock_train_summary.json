@@ -1,0 +1,113 @@
+{
+  "clock_mode": "single_clock",
+  "nan_steps": 0,
+  "manifest": {
+    "train_total": 2000,
+    "train_by_cat": {
+      "real_audio_math_B1": 1000,
+      "real_audio_math_Binf": 1000
+    },
+    "val_total": 72,
+    "val_by_cat": {
+      "real_audio_math_B1": 44,
+      "real_audio_math_Binf": 28
+    },
+    "eval_leaks": 0,
+    "seen_budgets": [
+      "B1",
+      "Binf"
+    ],
+    "held_out_budgets": [
+      "B2",
+      "B4",
+      "B8",
+      "R[1,16]"
+    ]
+  },
+  "history": [
+    {
+      "step": 25,
+      "lr": 8.33e-05,
+      "loss_st": 1.7209,
+      "loss_tt": 1.6584,
+      "elapsed_s": 111.6
+    },
+    {
+      "step": 50,
+      "lr": 9.88e-05,
+      "loss_st": 0.9148,
+      "loss_tt": 0.3297,
+      "elapsed_s": 220.8
+    },
+    {
+      "step": 75,
+      "lr": 9.4e-05,
+      "loss_st": 0.53,
+      "loss_tt": 0.3243,
+      "elapsed_s": 326.8
+    },
+    {
+      "step": 100,
+      "lr": 8.59e-05,
+      "loss_st": 0.4632,
+      "loss_tt": 0.1488,
+      "elapsed_s": 439.2
+    },
+    {
+      "step": 125,
+      "lr": 7.52e-05,
+      "loss_st": 0.2529,
+      "loss_tt": 0.0897,
+      "elapsed_s": 553.1
+    },
+    {
+      "step": 150,
+      "lr": 6.28e-05,
+      "loss_st": 0.5402,
+      "loss_tt": 0.3194,
+      "elapsed_s": 668.8
+    },
+    {
+      "step": 175,
+      "lr": 4.98e-05,
+      "loss_st": 0.5786,
+      "loss_tt": 0.2965,
+      "elapsed_s": 784.4
+    },
+    {
+      "step": 200,
+      "lr": 3.72e-05,
+      "loss_st": 0.372,
+      "loss_tt": 0.1031,
+      "elapsed_s": 886.1
+    },
+    {
+      "step": 225,
+      "lr": 2.61e-05,
+      "loss_st": 0.3685,
+      "loss_tt": 0.1268,
+      "elapsed_s": 995.9
+    },
+    {
+      "step": 250,
+      "lr": 1.74e-05,
+      "loss_st": 0.3363,
+      "loss_tt": 0.0547,
+      "elapsed_s": 1107.8
+    },
+    {
+      "step": 275,
+      "lr": 1.19e-05,
+      "loss_st": 0.2216,
+      "loss_tt": 0.0411,
+      "elapsed_s": 1210.7
+    },
+    {
+      "step": 300,
+      "lr": 1e-05,
+      "loss_st": 0.2466,
+      "loss_tt": 0.1207,
+      "elapsed_s": 1325.0
+    }
+  ]
+}

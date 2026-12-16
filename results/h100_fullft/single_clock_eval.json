@@ -1,0 +1,102 @@
+{
+  "clock_mode": "single_clock",
+  "train_s": 971.5,
+  "eval_s": 2569.2,
+  "nan_steps_train": 0,
+  "drops": {
+    "gsm8k_100_greedy": {
+      "min_seen": 65.0,
+      "min_unseen": 64.0,
+      "drop_pp": 1.0
+    },
+    "queue_50_q1": {
+      "min_seen": 60.0,
+      "min_unseen": 58.0,
+      "drop_pp": 2.0
+    },
+    "queue_50_q2": {
+      "min_seen": 56.0,
+      "min_unseen": 58.0,
+      "drop_pp": -2.0
+    },
+    "gsm8k_100_meta_sampling": {
+      "min_seen": 64.0,
+      "min_unseen": 64.0,
+      "drop_pp": 0.0
+    }
+  },
+  "gsm8k_100_greedy": {
+    "B1": {
+      "n": 100,
+      "seen": true,
+      "st_acc_pct": 65.0,
+      "st_ci95": [
+        55.2,
+        73.6
+      ],
+      "tt_acc_pct": 65.0,
+      "think_closed_pct": 99.0,
+      "own_ut_wer_pct": 21.1,
+      "tta_mean_s": 5.37,
+      "tta_p50_s": 5.04,
+      "nan_count": 0
+    },
+    "B8": {
+      "n": 100,
+      "seen": false,
+      "st_acc_pct": 64.0,
+      "st_ci95": [
+        54.2,
+        72.7
+      ],
+      "tt_acc_pct": 65.0,
+      "think_closed_pct": 99.0,
+      "own_ut_wer_pct": 21.09,
+      "tta_mean_s": 0.86,
+      "tta_p50_s": 0.8,
+      "nan_count": 0
+    }
+  },
+  "queue_50_greedy": {
+    "B1": {
+      "n": 50,
+      "seen": true,
+      "q1_st_pct": 60.0,
+      "q2_st_pct": 56.0,
+      "joint_st_pct": 36.0,
+      "two_thinks_pct": 98.0,
+      "false_yields": 0,
+      "q2_tail_ut_wer_pct": 37.15,
+      "tta_q2_mean_s": 5.73,
+      "nan_count": 0
+    },
+    "B8": {
+      "n": 50,
+      "seen": false,
+      "q1_st_pct": 58.0,
+      "q2_st_pct": 58.0,
+      "joint_st_pct": 36.0,
+      "two_thinks_pct": 98.0,
+      "false_yields": 0,
+      "q2_tail_ut_wer_pct": 37.53,
+      "tta_q2_mean_s": 0.93,
+      "nan_count": 0
+    }
+  },
+  "gsm8k_100_meta_sampling": {
+    "B1": {
+      "n": 50,
+      "seen": true,
+      "st_acc_pct": 64.0,
+      "think_closed_pct": 98.0,
+      "nan_count": 0
+    },
+    "B8": {
+      "n": 50,
+      "seen": false,
+      "st_acc_pct": 64.0,
+      "think_closed_pct": 98.0,
+      "nan_count": 0
+    }
+  }
+}
